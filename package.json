@@ -1,0 +1,20 @@
+{
+  "name": "presupuestos-3d",
+  "version": "1.0.0",
+  "description": "PWA de presupuestación para negocio de impresión 3D",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "express": "^4.22.3",
+    "jspdf": "^2.5.2"
+  }
+}
